@@ -1,0 +1,6 @@
+{
+  "servers": [
+    { "name": "TIRMONI", "host": "tirmoni.play.ski", "port": 25565 }
+  ],
+  "contentVersion": 1
+}
