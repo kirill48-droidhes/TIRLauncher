@@ -1,10 +1,10 @@
 {
-  "version": "1.2",
-  "url": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.2/TIRLauncher-1.2.exe",
-  "msi": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.2/TIRLauncher-1.2.msi",
-  "zip": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.2/TIRLauncher-portable-1.2.zip",
-  "sha256": "0c4fb3416ff769f4694f2279e84f7eedd23fbe023903a1ff0cd345cfdc04fb8f",
-  "signature": "hBPXa54FZMM8cAl0NHN1gQyJBGJuKREhLgYudIE8dUbIvuQMF8K+sPESDPLYUhv2hcWgp8qHOsxK8dy03mTNAg==",
-  "zipSignature": "LAXB739EcdIfDiNMyrKGUJxaJipORhnOK9p5OGo0UciaIoA91FzkH83mFf2MRWQAgnVZ3S8T2OldwyphXJgpCA==",
-  "notes": "Обновление 1.2: скриншоты, опросы, помощник «Не могу зайти», график онлайна, портативная версия"
+  "version": "1.3",
+  "url": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.3/TIRLauncher-1.3.exe",
+  "msi": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.3/TIRLauncher-1.3.msi",
+  "zip": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.3/TIRLauncher-portable-1.3.zip",
+  "sha256": "cf41abdf43a50317a7cef767a3a56a201799bbfdda0de6e41e2795eb70c5230b",
+  "signature": "FV/4QLjC/SZ3P40hTG3nJ3aUYJWc36vqpo7vd2aTGmA4FSpogjVXlMx8cX0bwYPP+hLn8KHUIhoUI3c5GgT8CQ==",
+  "zipSignature": "msL9nb8330PQBgAtZu8xvZHO15xg42iBHE432aHkwJ59zwkqJZlXeDe91wKNBW294y+uqbcJiBDtpCSd0rZwCw==",
+  "notes": "Обновление 1.3: скриншоты, опросы, помощник «Не могу зайти», график онлайна, портативная версия"
 }
