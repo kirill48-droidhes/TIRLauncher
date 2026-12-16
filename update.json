@@ -1,10 +1,10 @@
 {
-  "version": "1.4",
-  "url": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.4/TIRLauncher-1.4.exe",
-  "msi": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.4/TIRLauncher-1.4.msi",
-  "zip": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.4/TIRLauncher-portable-1.4.zip",
-  "sha256": "b189c04144665d4a666de513a1a33f4a04c5408fa71bb2d87c2c9dd09c1e6460",
-  "signature": "cxMIToAKWT/cLm+Ep2YIFqYHqr62kGKi4qsYWPHz4JOxhqrUkTOktwK1Pga15KYtG2rgvR2B/uu7Us6ICw9+DQ==",
-  "zipSignature": "cdKrypGr+zRXqtnq7DwB7Zp8toL6jXahmVHJy7rFIZc8C5MPazv1KH3ZECQR+QDhdtUIqmmJ7+KYDYnS9Nh3Cw==",
+  "version": "1.5",
+  "url": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.4/TIRLauncher-1.5.exe",
+  "msi": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.4/TIRLauncher-1.5.msi",
+  "zip": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.4/TIRLauncher-portable-1.5.zip",
+  "sha256": "dab15da9fb2a9a1800d828fe86aa80586b5d28f609b6c0ff55257011d9e98424",
+  "signature": "ZACSUzNNsNDWc97GsbxYkCfyl44DDH+M0iLj7yPXnPgnkklOpc7Dq699raQmlZp91NOwiBZi+lkSw6ZVo7zJBg==",
+  "zipSignature": "sKYqkM4NrXdOLZOJG2wGHRfcE/P1tVHG82SsxC2AAbafPWXvXbJeGEshDID1JRBAotKeoL5wc6jxCk7MEklUAw==",
   "notes": "Версия 1.4: окно на весь экран, эффекты и анимации (в том числе 60 FPS), готовые темы, ускорение модами, настройки Windows для игр, проверка диска, менеджер ресурспаков и шейдеров, запасное зеркало загрузок, тест производительности"
 }
