@@ -1,10 +1,10 @@
 {
-  "version": "1.5",
-  "url": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.5/TIRLauncher-1.5.exe",
-  "msi": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.5/TIRLauncher-1.5.msi",
-  "zip": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.5/TIRLauncher-portable-1.5.zip",
-  "sha256": "dab15da9fb2a9a1800d828fe86aa80586b5d28f609b6c0ff55257011d9e98424",
-  "signature": "ZACSUzNNsNDWc97GsbxYkCfyl44DDH+M0iLj7yPXnPgnkklOpc7Dq699raQmlZp91NOwiBZi+lkSw6ZVo7zJBg==",
-  "zipSignature": "sKYqkM4NrXdOLZOJG2wGHRfcE/P1tVHG82SsxC2AAbafPWXvXbJeGEshDID1JRBAotKeoL5wc6jxCk7MEklUAw==",
-  "notes": "Версия 1.5: 3D-просмотр скинов и плащей, вкладка «Версии» с выбором значка установки, загрузчики Quilt и NeoForge, каталог модов, ресурспаков, шейдеров и датапаков с автопереводом, избранным и проверкой совместимости модов, исправление падений игры одной кнопкой, праздничные темы, оформление применяется сразу и сбрасывается по частям, своя верхняя полоса окна, минимум нагрузки от лаунчера во время игры"
+  "version": "1.6",
+  "url": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.6/TIRLauncher-1.6.exe",
+  "msi": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.6/TIRLauncher-1.6.msi",
+  "zip": "https://github.com/kirill48-droidhes/TIRLauncher/releases/download/v1.6/TIRLauncher-portable-1.6.zip",
+  "sha256": "080cf9524efdac5085b1ab72281252fb19eb87434637d2b64fbf4533e66b49c7",
+  "signature": "4wU1BY9kRYiKp6tcaytl/cXvPL0UcV0bA3ZR6m691z4rwLBAHmoqya84mCVVOHTUIN5phJb9pSQaK4/3Dq/sDQ==",
+  "zipSignature": "56LrEdiUVshCccRroX1GS081Xtf+znSrNDUpqk0XK7v4TCP0tG2jXxiegk/Wk8g3ODOWlDziFQjiUm/GtnerBg==",
+  "notes": "Что нового в 1.6:\n• Новая страница «Версии»: у каждой установки своя папка игры, «Новая установка» одним пунктом в списке\n• Поиск виновного мода при вылете, кнопка «Отключить»\n• Quilt для Minecraft 26.x, подсказка при вылете из-за старого загрузчика\n• Мои пресеты оформления и тема «Любимая тема TIRMONI»\n• Свой курсор, пиксельный шрифт, улучшенные ползунки и панели\n• Исправлены пустое поле версии, мигание при переходе между вкладками, размытая аватарка\n•"
 }
